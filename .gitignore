@@ -70,3 +70,4 @@ openclaw/dist/
 # Astro build output (CI builds it on deploy)
 site/dist/
 .worktrees/
+.claude/debug-logs/
